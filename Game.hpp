@@ -81,6 +81,7 @@ public:
                     break;
                 }
             }
+            
             refil_ammo();
 
             for (auto b : Game_Entities.get_mapped_entities("bullet")) {
