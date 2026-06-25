@@ -1,8 +1,7 @@
 # JusText Engine
 A simple CMD/Terminal Game engine with ECS implementation(learning purpose). 
-<br>
-<video src="assets/main_menu.mov" controls width="100%">
-<br>
+
+https://github.com/user-attachments/assets/46d59f5a-8d63-43f6-ba66-5efece5dcffe
 
 it uses only STL so is mostly cross-platform, because there is currently no metaprogramming in it and requires manual user input, see `ask_platform()` and `reset_cursor()` in `ECS/systems.hpp`
 
@@ -29,4 +28,4 @@ it uses only STL so is mostly cross-platform, because there is currently no meta
 2. <a href="https://cengizhanvarli.medium.com/iterator-invalidation-in-c-f9a0eced8dcf"> Iterator Invalidation </a> article on Medium helped in fixing certain memory related bugs.
 
 ## Example Game: Star Shooter
-<video src="assets/gameplay.mov" controls width="100%">
+https://github.com/user-attachments/assets/bd1b5d63-f67e-43ce-9147-40abef4208c0
