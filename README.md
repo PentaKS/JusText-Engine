@@ -1,5 +1,5 @@
 # JusText Engine
-A simple CMD/Terminal Game engine with ECS implementation(learning purpose). 
+A simple CMD/Terminal Game engine with <a href="https://en.wikipedia.org/wiki/Entity_component_system"> ECS </a> implementation(learning purpose). 
 
 https://github.com/user-attachments/assets/46d59f5a-8d63-43f6-ba66-5efece5dcffe
 
@@ -9,7 +9,7 @@ it uses only STL so is mostly cross-platform, because there is currently no meta
 1. It uses string vector to create a 2D character grid in the memory before displaying any almost all objects can asscess this character grid via their `pixel_data` which consists `pixels` containing a `position` component and a `char_value` component.
 2. You can create real Game Loops consisting of clearing, drawing, and displaying of the screen.
 3. You can also maintain draw order since every frame is in the memory before displaying the later drawn Entities seem to be on top of others. like in test game's main menu `Text` is displayed after the `particles`.
-4. With the power of ECS you can handle many objects at once. However since all the computations are on CPU you can't expect same performance on larger projects even the test game lags sometime (on a normal process priority).
+4. With the power of <a href="https://en.wikipedia.org/wiki/Entity_component_system"> ECS </a> you can handle many objects at once. However since all the computations are on CPU you can't expect same performance on larger projects even the test game lags sometime (on a normal process priority).
 5. you can make blocks and insert text in them along with it's positional parameters, infact All Entities are using `Blocks` as their shape.
 6. The Screen is constrained to show only what's on the screen making it infinite line in many Graphics libraries.
 7. You can directly import your ASCII Art into the game as vector of string as `inner_text` of the `Block` to use it as a Game asset (see `spwan_player()` in Game.hpp).
